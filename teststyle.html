@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        div, h2, p {
+            border: 1px solid red;
+        }
+
+        #div1 {
+            
+            text-align: center;
+            width: 80%;
+            /* margin: 10px 20px 10px 20px; top right bottom left */
+            /* margin: 10px 20px;  top, right 나머지 복사해서 똑같은 값 top->bottom right->left */
+            /* margin: 10px;  4개 전부 10px */
+
+            /* 반드시 width 가 100% 보다 작아야함 그래야 margin 사용가능 */
+            margin: 0px auto;
+            margin-bottom: 30px;
+        }
+
+    #div2, span {
+        width: 80%; 
+        height: 100px;
+    }
+
+    #div2 {
+        display: inline;
+    } 
+    span {
+        display: block;
+    }
+
+
+    </style>
+
+</head>
+<body>
+    <div id="div1">
+    <h2>Hello</h2>
+    <p>안녕하세요</p>
+    </div>
+
+    <div id="div2">div2</div>
+    <span style="border:1px solid red;">span1</span>
+    <span style="border:1px solid red;">span2</span>
+</body>
+</html>
