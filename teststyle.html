@@ -4,50 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-
     <style>
-
         div, h2, p {
             border: 1px solid red;
-        }
-
-        #div1 {
-            
-            text-align: center;
+        } 
+        #div1 {             
+            text-align :center;  
             width: 80%;
-            /* margin: 10px 20px 10px 20px; top right bottom left */
-            /* margin: 10px 20px;  top, right 나머지 복사해서 똑같은 값 top->bottom right->left */
-            /* margin: 10px;  4개 전부 10px */
-
-            /* 반드시 width 가 100% 보다 작아야함 그래야 margin 사용가능 */
-            margin: 0px auto;
+            /* margin: 10px 20px 10px 20px;  top right bottom left    
+            margin : 10px 20px; == top, right 나머지 복사 
+            margin : 10px;  == 10px 10px 10px 10px;
+            반드시 width < 100%  */
+            margin : 0px auto;  
             margin-bottom: 30px;
+        } 
+
+        #div2, span {width :80%; height : 100px; }
+        #div2 { display: inline; }
+        span { display : block;}
+
+        p {   
+           padding:10px 20px 30px 40px;           
         }
 
-    #div2, span {
-        width: 80%; 
-        height: 100px;
-    }
+        .cls1 {
+            margin: 10px 20px 10px 20px;
+        }
 
-    #div2 {
-        display: inline;
-    } 
-    span {
-        display: block;
-    }
+        a[target] {
+            background: yellow;
+        }
 
+        #a2 {
+            color: red;
+        }
+
+        a:first-child {
+            color: cyan;
+        }
+        a:first-of-type {
+            color: green;
+        }
+
+        a[href="https://www.daum.net"] {
+            text-decoration: line-through;
+        }
 
     </style>
-
 </head>
-<body>
-    <div id="div1">
-    <h2>Hello</h2>
-    <p>안녕하세요</p>
+    <div>
+        <h2>사이트 목록</h2>
+        <a href="https://www.naver.com" target="_blank">Naver(새창)</a><br>
+        <a href="https://www.nate.com" id="a2">Nate</a><br>
+        <a href="https://www.daum.net">Daum</a><br>
     </div>
+<body>
+   <div id="div1">
+    <h2>Hello</h2>
+    <p>안냥하세요</p>
+   </div>   
 
-    <div id="div2">div2</div>
-    <span style="border:1px solid red;">span1</span>
-    <span style="border:1px solid red;">span2</span>
+   <div id="div2">div2</div>
+   <span style="border:1px solid red;">span1</span>
+   <span style="border:1px solid red;">span2</span>
+
+   <p>문단</p>
+   <div class="cls1">div 입니다</div>
+   <div class="cls1">div 입니다</div>
+
+   <hr>
+   <h2> H2 tag 연습입니다 따라치세요</h2>
+   &lt;h2&gt;H2 tag 연습입니다 따라치세요&lt;/h2&gt;
+   <h2> H2 tag 연습입니다 따라치세요</h2>
+
 </body>
 </html>
